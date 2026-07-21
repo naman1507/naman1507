@@ -1,97 +1,131 @@
-### Hi there I'm Naman Agarwal 👋
+### Hi there, I'm Naman Agarwal 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=I'm+a+Software+Developer...;I'm+also+a+Data+Scientist...;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=28&lines=Software+Engineer+%7C+Technical+Lead;Backend+%26+Distributed+Systems+Engineer;Building+Scalable+Analytics+Platforms;Java+%7C+Spring+Boot+%7C+Kafka+%7C+ClickHouse;IEEE+ICASSP+2025+Research+Author)](https://git.io/typing-svg)
 
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+<picture>
+<img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="260px">
+</picture>
 
-<h3> Here's some fun facts about me: </h3>
+# 👨🏻‍💻 About Me
 
-- 🔭 I’m currently working at Radcom Ltd. as a Software Engineer – R&D and Analytics.
-- 🌱 I've 3+ years of professional experience, worked at Cognizant, Intel as Python Software Developer and S3 Labs, IIT Bhilai as R&D Software Engineer and Data Scientist. 
-- 👯 I’m looking to collaborate on Software Development, Machine Learning, Deep Learning and Generative AI Projects.
-- 🤔 I’m currently open for a new `job opportunity`, this is [MY RESUME](https://drive.google.com/file/d/1bLOwER3ASyHP0QPdZewoCbOOcu1Q3vqp/view?usp=sharing)
+I'm a **Software Engineer and Technical Lead** passionate about building **enterprise-scale backend systems**, **distributed data processing platforms**, and **real-time analytics products**.
 
+Currently working at **RADCOM Ltd.**, where I contribute to the **RADCOM Analytics Designer Module (ADM)** — a configurable real-time analytics platform for telecom operators.
 
+My interests include:
 
+- Backend Engineering
+- Distributed Systems
+- Apache Kafka & Event Streaming
+- Spring Boot Microservices
+- Kubernetes
+- ClickHouse
+- AI Applications & LLMs
 
-## 🛠️ My Skills
+---
 
-### 👉 Programming languages
+# 🚀 Highlights
 
-<a href="https://python.org/">
-    <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  </a>&nbsp;
-<a href="https://www.c.com/en/">
-    <img alt="C" src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"/>
-  </a>&nbsp;
-<a href="https://www.c++.com/en/">
-    <img alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  </a>&nbsp;
+- 🔭 **Technical Lead | Software Engineer – R&D & Analytics** at **RADCOM Ltd.**
+- ⚙️ Core engineer behind **RADCOM Analytics Designer Module (ADM)**.
+- 🚀 Led an **Apache Flink Proof of Concept**, reducing aggregation latency from **20 minutes to 4 minutes**.
+- 📡 Building scalable **Java + Spring Boot + Kafka + ClickHouse** based analytics platforms.
+- 🎓 **First Author** at **IEEE ICASSP 2025**.
+- 💡 Passionate about **Distributed Systems, Backend Engineering and AI-powered Applications.**
+- 📄 Resume: **Coming Soon**
 
+---
 
-</p>
+# 📖 Research Publication
 
-### 👉 Frameworks
-<a href="https://scikit-learn.org/" target="_blank">
-    <img alt="Scikit Learn" src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white">
-</a> &nbsp;
-<a href="https://keras.io/" target="_blank"> 
-    <img alt="Keras" src="https://img.shields.io/badge/Keras-EE4C2C?style=for-the-badge&logo=Keras&logoColor=white">
-</a>&nbsp;
-<a href="https://pytorch.org/" target="_blank"> 
-    <img alt="Pytorch" src="https://img.shields.io/badge/PyTorch-F7931E?style=for-the-badge&logo=PyTorch&logoColor=white">
-</a>&nbsp;
-<a href="https://metaflow.org/" target="_blank"> 
-    <img alt="Metaflow" src="https://img.shields.io/badge/Metaflow-EE4C2C?style=for-the-badge&logo=Metaflow&logoColor=white">
-</a>&nbsp;
-<a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank"> 
-    <img alt="Flask" src="https://img.shields.io/badge/Flask-FCC624?style=for-the-badge&logo=Flask&logoColor=black">
-</a>&nbsp;
-<a href="https://flink.apache.org/" target="_blank"> 
-    <img alt="Apache Flink" src="https://img.shields.io/badge/Apache Flink-EE4C2C?style=for-the-badge&logo=Apache Flink&logoColor=white">
-</a>&nbsp;
-<a href="https://kafka.apache.org/" target="_blank"> 
-    <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache Kafka-F7931E?style=for-the-badge&logo=Apache Kafka&logoColor=white">
-</a>
+### 📝 Multivariate Time Series Data Mining for Failure Prediction & Root Cause Analysis
 
+**IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) 2025**
 
-### 👉 Databases
-<a href="https://www.mysql.com/"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-2CA5E0?style=for-the-badge&logo=mysql&logoColor=white"></a>&nbsp;
-<a href="https://www.postgresql.org/"><img alt="PostgreSQL" src ="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/></a>&nbsp;
-<a href="https://www.influxdata.com/"><img alt="InfluxDb" src ="https://img.shields.io/badge/InfluxDb-0078D4?style=for-the-badge&logo=influxdb&logoColor=white"/></a>&nbsp;
-<a href="https://www.pinecone.io/"><img alt="Pinecone" src ="https://img.shields.io/badge/Pinecone-%23121011?style=for-the-badge&logo=pinecone&logoColor=black"/></a>&nbsp;
-<a href="https://www.mongodb.com/"><img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/></a>&nbsp;
-<a href="https://neo4j.com/"><img alt="Neo4j" src ="https://img.shields.io/badge/Neo4j-F05032?style=for-the-badge&logo=neo4j&logoColor=black"/></a>
+Proposed a multivariate anomaly detection framework for industrial predictive maintenance introducing a novel **Lead-Time evaluation metric** for early failure prediction and root-cause analysis.
 
+📄 **Paper:** https://ieeexplore.ieee.org/document/10888297
 
- ### 👉 Software & OS
- 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)&nbsp;
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)&nbsp;
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)&nbsp;
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![Kubernetes](https://img.shields.io/badge/Kubernetes-FCC624?style=for-the-badge&logo=kubernetes&logoColor=white)&nbsp;
-    
+---
 
-### 👉 Data Visualization
-<a href="https://grafana.com/"><img alt="Grafana" src="https://img.shields.io/badge/Grafana-FE7A16?style=for-the-badge&logo=grafana&logoColor=black"></a>&nbsp;
-<a href="https://powerbi.microsoft.com/en-us/desktop/"><img alt="PowerBI" src ="https://img.shields.io/badge/PowerBI-FE7A16?style=for-the-badge&logo=powerbi&logoColor=white"/></a>&nbsp;
-<a href="https://plotly.com/python/"><img alt="Plotly" src ="https://img.shields.io/badge/Plotly-0078D4?style=for-the-badge&logo=plotly&logoColor=white"/></a>
+# 🛠 Tech Stack
 
+## 💻 Programming Languages
 
-### 🤝🏻 &nbsp;Connect with Me
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+---
+
+## ⚙️ Backend & Distributed Systems
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Flink](https://img.shields.io/badge/Apache_Flink-E6526F?style=for-the-badge&logo=apacheflink&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+---
+
+## 🗄 Databases
+
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+
+---
+
+## 🤖 AI / Machine Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8A2BE2?style=for-the-badge)
+![Metaflow](https://img.shields.io/badge/Metaflow-1D4ED8?style=for-the-badge)
+
+---
+
+## 📊 Observability
+
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+---
+
+## 🏆 Achievements
+
+🥇 Technical Lead at RADCOM Ltd.
+
+📄 First Author — IEEE ICASSP 2025
+
+🎓 GATE Qualified (CS & IT)
+
+🚀 Reduced streaming aggregation latency by **80%** using Apache Flink
+
+---
+
+## 🤝 Connect with Me
 
 <p align="center">
-<a href="https://www.linkedin.com/in/naman-agarwal-bbb9b6158/"><img src="https://img.shields.io/badge/-Naman-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:namanagarwal097@gmail.com"><img src="https://img.shields.io/badge/-Naman-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/naman_agarwal_97/"><img src="https://img.shields.io/badge/-Naman-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
+
+<a href="https://www.linkedin.com/in/naman-agarwal-bbb9b6158/">
+<img src="https://img.shields.io/badge/LinkedIn-Naman_Agarwal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:namanagarwal097@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-namanagarwal097@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/naman_agarwal_97/">
+<img src="https://img.shields.io/badge/Instagram-@naman__agarwal__97-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
 </p>
-
-     
-    
-
-

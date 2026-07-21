@@ -161,7 +161,7 @@ I also enjoy working on **Artificial Intelligence**, **Machine Learning**, and *
 <img src="https://img.shields.io/badge/Gmail-namanagarwal097@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/naman_agarwal_97/">
+<a href="https://www.instagram.com/namanispallindrome/">
 <img src="https://img.shields.io/badge/Instagram-@namanispallindrome-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 

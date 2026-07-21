@@ -162,7 +162,7 @@ I also enjoy working on **Artificial Intelligence**, **Machine Learning**, and *
 </a>
 
 <a href="https://www.instagram.com/naman_agarwal_97/">
-<img src="https://img.shields.io/badge/Instagram-@naman__agarwal__97-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-@namanispallindrome-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </p>
